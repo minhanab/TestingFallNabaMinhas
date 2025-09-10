@@ -14,6 +14,7 @@ public class Student // model the student raw data
    private int sid; // principle "encapsulation", cannot access from main
     private int sem;
     private int semester;
+    private int prgname;
     /**
      * @return the name
      */
