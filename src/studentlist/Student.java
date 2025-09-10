@@ -13,6 +13,7 @@ public class Student // model the student raw data
     private String name; // variables private 
    private int sid; // principle "encapsulation", cannot access from main
     private int sem;
+    private int semester;
     /**
      * @return the name
      */
