@@ -14,8 +14,9 @@ public class Student // model the student raw data
    private int sid; // principle "encapsulation", cannot access from main
     private int sem;
     private int semester;
-    private int prgname;
+    private String prgname;
     private int prgcode;
+    
     /**
      * @return the name
      */
@@ -56,5 +57,7 @@ public class Student // model the student raw data
      */
     public void setSem(int sem) {
         this.sem = sem;
+
+       
     }
 }
