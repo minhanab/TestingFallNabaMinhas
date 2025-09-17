@@ -15,6 +15,7 @@ public class Student // model the student raw data
     private int sem;
     private int semester;
     private int prgname;
+    private int prgcode;
     /**
      * @return the name
      */
