@@ -17,7 +17,8 @@ public class StudentList {
         // TODO code application logic here
         //user interaction
         // define 3 students and print sid, name  
-        Student[] list = new Student[3]; // sid, name 
+        //Add fourth student
+        Student[] list = new Student[4]; // sid, name 
         //array of object declaration
         //create object
         Student s1 = new Student();
@@ -27,12 +28,17 @@ public class StudentList {
         s2.setName("tarun");
         s2.setSid(12);
          Student s3 = new Student();
+        //Adding fourth student to the array
         s3.setName("Naba");
         s3.setSid(13);
+        Student s4 = new Student();
+        s4.setName("Mary");
+        s4.setSid(14);
        // s1,s2,s3 - saved the object in array
        list[0] = s1;
        list[1]=s2;
        list[2]=s3;
+       list[3]= s4;
        for(int i=0;i<list.length;i++)
        {
           System.out.println(list[i].getName()+ " "+list[i].getSid());
