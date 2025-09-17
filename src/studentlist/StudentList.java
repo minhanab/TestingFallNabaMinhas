@@ -27,7 +27,7 @@ public class StudentList {
         s2.setName("tarun");
         s2.setSid(12);
          Student s3 = new Student();
-        s3.setName("john");
+        s3.setName("Naba");
         s3.setSid(13);
        // s1,s2,s3 - saved the object in array
        list[0] = s1;
